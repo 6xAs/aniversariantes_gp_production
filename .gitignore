@@ -1,0 +1,10 @@
+# pasta screts 
+secrets/
+
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.ENV/
